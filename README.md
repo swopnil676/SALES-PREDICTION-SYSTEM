@@ -3,13 +3,14 @@
 
 RevenueIQ is a Machine Learning-based E-Commerce Revenue Prediction application that estimates order revenue based on customer order details. It uses a trained Random Forest Regression model with a FastAPI backend and a modern, responsive frontend.
 
-## 🚀 Live Application
-
-**[Visit RevenueIQ](https://sales-prediction-system-woad.vercel.app/)**
-
 ## 📸 Application Preview
 
-![RevenueIQ Application Preview](assets/application-preview.png)
+<img width="1231" height="911" alt="image" src="https://github.com/user-attachments/assets/97b2a0e8-10c1-4d4b-b2c3-7908fd378b6b" />
+
+
+## 🚀 Live Application
+
+**[Visit RevenueIQ (Revenue Prediction App)](https://sales-prediction-system-woad.vercel.app/)**
 
 ## ✨ Features
 
@@ -76,7 +77,6 @@ The model uses the following features:
 | Method | Endpoint | Description |
 |---|---|---|
 | GET | `/` | Home / Frontend |
-| GET | `/health` | API Health Check |
 | POST | `/predict` | Revenue Prediction |
 | GET | `/docs` | Swagger API Documentation |
 
@@ -91,10 +91,6 @@ SALES-PREDICTION-SYSTEM/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
-│
-├── assets/
-│   └── application-preview.png
-│
 ├── E-CommerceSalesAnalytics.csv
 ├── ecommerce_revenue_model.pkl
 ├── main.py
@@ -144,7 +140,6 @@ uvicorn main:app --reload
 
 - Frontend: http://127.0.0.1:8000/
 - API Documentation: http://127.0.0.1:8000/docs
-- Health Check: http://127.0.0.1:8000/health
 
 ## 🔮 Example Prediction Input
 
